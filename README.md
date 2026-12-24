@@ -15,7 +15,7 @@ Then open http://localhost:3000.
 | Folder | What is in it |
 | --- | --- |
 | `src/` | The elements. `kit.js` holds the small 3D engine they share. |
-| `media/` | Recorded animations. The GIFs are made from these during the build. |
+| `media/` | One recorded clip per element. The WebP, GIF and MP4 files are all made from these during the build. |
 | `build/` | Turns `src/` and `media/` into the site in `dist/`. |
 
 The 3D elements are ray marched in WebGL 2 with no libraries. A copied snippet needs nothing else on the page.
