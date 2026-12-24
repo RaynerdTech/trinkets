@@ -1,0 +1,17 @@
+{
+  "name": "trinkets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated elements you can copy: a waving Santa, liquid metal buttons, a black hole loader and more.",
+  "scripts": {
+    "build": "node build/make.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "sharp": "^0.35.6"
+  }
+}
